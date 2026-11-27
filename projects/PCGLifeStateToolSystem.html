@@ -1,0 +1,106 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>PCG Life State Tool System - Kat Moss</title>
+
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/site.css" />
+
+    <script src="../js/theme-toggle.js" defer></script>
+</head>
+
+<body class="light">
+
+    <header class="top-nav">
+        <div class="brand">Kat Moss</div>
+
+        <nav class="nav-right">
+            <a href="../index.html">Home</a>
+            <a href="../projects/index.html">Projects</a>
+            <a href="../about.html">About</a>
+            <a href="../Kat Moss Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+            <a href="../contact.html">Contact</a>
+        </nav>
+
+        <button id="themeToggle" class="theme-switch">
+            <div class="switch-track">
+                <div class="switch-thumb">
+                    <img src="../images/sun.png" class="icon-sun" alt="Light mode" />
+                    <img src="../images/moon.png" class="icon-moon" alt="Dark mode" />
+                </div>
+            </div>
+        </button>
+    </header><main class="project-page">
+
+        <!-- Top Row: Back + Title -->
+        <div class="project-top-row">
+            <a href="../projects/index.html" class="back-button">← Back to Projects</a>
+            <h1 class="project-page-title">PCG Life State Tool System</h1>
+            <div class="top-spacer"></div>
+        </div>
+
+        <!-- Hero Section: Video + Metadata -->
+        <section class="project-hero">
+
+            <div class="project-video-hero">
+                <iframe src="https://www.youtube.com/embed/H4jkArlPg4A&t"
+                        title="PCG NPC Life Simulator Technical Breakdown"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                </iframe>
+            </div>
+
+            <div class="project-meta-card">
+                <p><strong>Role:</strong> Solo Developer</p>
+                <p><strong>Team:</strong> Myself</p>
+                <p><strong>Language:</strong> C++/Blueprints</p>
+                <p><strong>Engine:</strong> UE5</p>
+                <p><strong>Duration:</strong> 8 Weeks</p>
+                <p><strong>Completion:</strong> Finished/Future Expansion In Works</p>
+                <a href="https://github.com/Kat-Moss13/PCGArtefact"
+                   class="steam-button"
+                   target="_blank">
+                    Go look at the code!
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Middle Section: Overview + Contributions with 4 images -->
+        <section class="project-middle">
+
+            <div class="project-images-left">
+                <img src="../images/PCGLS-extra3.png" alt="Extra Image 1">
+                <img src="../images/PCGLS-extra2.png" alt="Extra Image 2">
+            </div>
+
+            <div class="project-info-card">
+                <h2>Overview</h2>
+                <p>
+                    This is a PCG tool system that allows the generation of NPCs which different life states and for those states to update over time.
+                    These states are then reflected in the NPCs behaviour and appearance.
+                    The system is designed to be a framework for both designers and programmers to use and expand upon for their own projects.
+                </p>
+
+                <h2>My Contributions</h2>
+                <p>
+                    This was a solo project with the main framework being built within C++ with event dispatchers on state updates being within blueprints for easy designer accessibility.
+                    This system is planned to include AI behaviour integration but in its current state it is just the NPC generation and time based state evaluation.
+                </p>
+            </div>
+
+            <div class="project-images-right">
+                <img src="../images/PCGLS-extra1.png" alt="Extra Image 3">
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+</body>
+</html>
